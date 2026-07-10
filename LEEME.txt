@@ -1,0 +1,13 @@
+INSTRUCCIONES
+
+1. Descomprime el archivo ZIP.
+2. Abre index.html en el navegador.
+3. El logotipo nuevo ya está integrado.
+4. Las carreras incluidas son:
+   - Informática
+   - Enfermería General
+   - Contabilidad
+
+Para agregar fotos o videos:
+- Coloca imágenes dentro de la carpeta img.
+- Después reemplaza los espacios de la sección Galería.
